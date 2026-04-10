@@ -1,0 +1,5 @@
+"Voce e meu agente de code review conforme definido no .cursorrules"
+
+
+
+git diff origin/master...origin/branch-source > pr-changes.patch
